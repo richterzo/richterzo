@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-labelledby="t d">
-  <title id="t">Riccardo Terzaghi, full-stack developer in Bologna</title>
-  <desc id="d">Websites, systems and automation. Made to measure.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-labelledby="t">
+  <title id="t">Hi, I'm Riccardo. I write code in Bologna.</title>
   <style>
     .sans { font-family: 'Helvetica Neue', Helvetica, Arial, 'Segoe UI', system-ui, sans-serif; }
     .hand { font-family: 'Bradley Hand', 'Segoe Print', 'Comic Sans MS', cursive; font-weight: 700; }
@@ -14,16 +13,14 @@
       .late { animation: none; opacity: 1; }
     }
   </style>
-  <text class="sans" x="4" y="34" font-size="13" font-weight="600" letter-spacing="2.2" fill="#6f6a62">RICCARDO TERZAGHI  ·  FULL-STACK DEVELOPER IN BOLOGNA</text>
-  <line x1="4" y1="52" x2="876" y2="52" stroke="#d0caba" stroke-width="1"/>
-  <text class="sans" x="2" y="112" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#141210" textLength="746" lengthAdjust="spacingAndGlyphs">Websites, systems and automation.</text>
-  <text class="sans" x="36" y="186" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#141210" textLength="366" lengthAdjust="spacingAndGlyphs">Made to measure.</text>
-  <svg x="6" y="134" width="428" height="82" viewBox="0 0 400 140" preserveAspectRatio="none" overflow="visible">
+  <text class="sans" x="4" y="92" font-size="50" font-weight="700" letter-spacing="-1.2" fill="#141210" textLength="150" lengthAdjust="spacingAndGlyphs">Hi, I'm</text>
+  <text class="sans" x="186" y="92" font-size="50" font-weight="700" letter-spacing="-1.2" fill="#141210" textLength="214" lengthAdjust="spacingAndGlyphs">Riccardo.</text>
+  <svg x="160" y="38" width="268" height="84" viewBox="0 0 400 140" preserveAspectRatio="none" overflow="visible">
     <path class="pen draw" pathLength="1" stroke-width="4" vector-effect="non-scaling-stroke"
       d="M300 18 C 230 4, 90 6, 34 30 C -6 48, 6 104, 70 120 C 150 140, 300 134, 362 108 C 410 86, 400 38, 330 20 C 300 12, 262 10, 236 12"/>
   </svg>
   <g class="late">
-    <path class="pen" stroke-width="2.5" d="M506 172 C 490 160, 472 160, 456 170 M467 160 L455 171 L470 177"/>
-    <text class="hand" x="520" y="182" font-size="25" fill="#d24a24" textLength="236" lengthAdjust="spacingAndGlyphs">around how you work</text>
+    <path class="pen" stroke-width="2.5" d="M500 78 C 484 66, 466 66, 450 76 M461 66 L449 77 L464 83"/>
+    <text class="hand" x="512" y="88" font-size="25" fill="#d24a24" textLength="250" lengthAdjust="spacingAndGlyphs">writing code in Bologna</text>
   </g>
 </svg>

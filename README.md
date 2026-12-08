@@ -1,14 +1,10 @@
-<a href="https://riccardoterzaghi.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="880" alt="Riccardo Terzaghi, full-stack developer in Bologna. Websites, systems and automation. Made to measure.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="880" alt="Hi, I'm Riccardo. I write code in Bologna.">
+</picture>
 
-I build custom management systems, automation and websites for startups, businesses and professionals.
+Mostly TypeScript these days, with some AWS on the side. I teach it now and then too.
 
-- AWS Certified Solutions Architect and Developer, re/Start Accredited Instructor
-- Mostly TypeScript, Next.js, Postgres and AWS
-- Most of my work is client work and lives in private repositories. The public record is on my site.
+Most of what I build lives in private repos, so there isn't much to look at here. The public bits are side projects: a [party game](https://github.com/richterzo/strunzapp) to play with friends and a [calisthenics tracker](https://github.com/richterzo/training-tracker-app).
 
-[riccardoterzaghi.com](https://riccardoterzaghi.com) · [LinkedIn](https://www.linkedin.com/in/riccardoterzaghi)
+More about me at [riccardoterzaghi.com](https://riccardoterzaghi.com).
